@@ -1,4 +1,4 @@
-export const SITE_URL = "https://example.com";
+export const SITE_URL = "https://fenweb-school-site.vercel.app";
 export const SITE_NAME = "Your School Name";
 export const SITE_SHORT_NAME = "YSN";
 export const OG_IMAGE = `${SITE_URL}/og-image.jpg`;
