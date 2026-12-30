@@ -1,7 +1,7 @@
 export const SITE_URL = "https://fenweb-school-site.vercel.app";
 export const SITE_NAME = "Your School Name";
 export const SITE_SHORT_NAME = "YSN";
-export const OG_IMAGE = `${SITE_URL}/og-image.jpg`;
+export const OG_IMAGE = `${SITE_URL}/og-cover.jpg`;
 export const OG_IMAGE_WIDTH = 1200;
 export const OG_IMAGE_HEIGHT = 630;
 export const PHONE_MAIN = "+233 XX XXX XXXX";
