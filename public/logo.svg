@@ -1,7 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" role="img" aria-label="Your Logo placeholder badge">
-  <path d="M100 12 172 40v80c0 52-38 86-72 100C66 206 28 172 28 120V40Z" fill="#ffffff" stroke="#041a36" stroke-width="9" stroke-linejoin="round"/>
-  <path d="M44 124c18-9 36-9 56 0 20-9 38-9 56 0v26c-18-9-36-9-56 0-20-9-38-9-56 0Z" fill="none" stroke="#041a36" stroke-width="5" stroke-linejoin="round"/>
-  <path d="M100 124v26" stroke="#041a36" stroke-width="4"/>
-  <text x="100" y="86" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="800" letter-spacing="2" fill="#041a36">YOUR</text>
-  <text x="100" y="112" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="800" letter-spacing="2" fill="#041a36">LOGO</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 132" role="img" aria-label="School crest placeholder">
+  <defs>
+    <linearGradient id="crest-shield" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#10315f"/>
+      <stop offset="1" stop-color="#071c3a"/>
+    </linearGradient>
+  </defs>
+  <path d="M60 4 112 22v46c0 30-22 51-52 62C30 119 8 98 8 68V22Z" fill="url(#crest-shield)"/>
+  <path d="M60 11 105 26.5V67c0 26.5-19 45.5-45 55.5C34 112.5 15 93.5 15 67V26.5Z" fill="none" stroke="#f3ead8" stroke-opacity=".55" stroke-width="1.5"/>
+  <circle cx="60" cy="43" r="8" fill="#ea5f0e"/>
+  <g stroke="#ea5f0e" stroke-width="2.4" stroke-linecap="round">
+    <path d="M60 26v4"/>
+    <path d="M45.5 31.5l2.8 2.8"/>
+    <path d="M74.5 31.5l-2.8 2.8"/>
+    <path d="M40 43h4.5"/>
+    <path d="M80 43h-4.5"/>
+  </g>
+  <path d="M60 66c-8-6-18-8-28-6v26c10-2 20 0 28 6Z" fill="#f7f0e1"/>
+  <path d="M60 66c8-6 18-8 28-6v26c-10-2-20 0-28 6Z" fill="#f7f0e1"/>
+  <path d="M60 66v26" stroke="#0b2347" stroke-width="2"/>
+  <g fill="none" stroke="#0b2347" stroke-opacity=".22" stroke-width="1.6" stroke-linecap="round">
+    <path d="M37 69c5-1 10 0 15 2.5"/>
+    <path d="M37 76c5-1 10 0 15 2.5"/>
+    <path d="M83 69c-5-1-10 0-15 2.5"/>
+    <path d="M83 76c-5-1-10 0-15 2.5"/>
+  </g>
 </svg>
