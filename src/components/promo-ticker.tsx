@@ -1,7 +1,7 @@
 const SEGMENTS = [
   { text: "Pay on delivery — pay after you approve", accent: true },
-  { text: "Founding-client prices · first 5 schools" },
-  { text: "Starter GHS 800 · Business GHS 1,500 · Premium GHS 2,000" },
+  { text: "Standard prices from 2027" },
+  { text: "Starter GHS 950 · Business GHS 1,650 · Premium GHS 2,500" },
   { text: "Free domain + hosting for year 1" },
   { text: "Live in 3–5 working days" },
   { text: "Domain renewal GHS 500/year from year 2" },
